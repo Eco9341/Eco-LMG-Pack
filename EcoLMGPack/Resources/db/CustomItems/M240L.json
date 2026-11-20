@@ -1,0 +1,2131 @@
+{
+  "6aed9c655c5911ba5980e5fb": {
+    "itemTplToClone": "65fb023261d5829b2d090755",
+    "parentId": "5447bed64bdc2d97278b4568",
+    "handbookParentId": "5b5f79a486f77409407a7f94",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Mods/M240L/weapon_m240l_container.bundle",
+        "rcid": ""
+      },
+    "Slots": [
+      {
+        "_name": "mod_magazine",
+        "_id": "65fb023261d5829b2d090756",
+        "_parent": "65fb023261d5829b2d090755",
+        "_props": {
+          "filters": [
+            {
+              "AnimationIndex": -1,
+              "Filter": [
+                "6aed9daf5c5911ba5980e5fd",
+                "69f72eb99e61b935ba556ef6"
+              ]
+            }
+          ]
+        },
+        "_required": false,
+        "_mergeSlotWithChildren": false,
+        "_proto": "55d30c394bdc2dae468b4577"
+      },
+      {
+        "_name": "mod_barrel_000",
+        "_id": "65fb023261d5829b2d090758",
+        "_parent": "65fb023261d5829b2d090755",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "6aef454f5edb96f8c3e93255",
+                "6aef47215edb96f8c3e9325d",
+                "6aef477b5edb96f8c3e9325f",
+                "6aef47955edb96f8c3e93261"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_required": true,
+        "_mergeSlotWithChildren": false,
+        "_proto": "55d30c4c4bdc2db4468b457e"
+      },
+      {
+        "_name": "mod_sight_rear_000",
+        "_id": "65fb023261d5829b2d09075a",
+        "_parent": "65fb023261d5829b2d090755",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "6aef481e5edb96f8c3e93265"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_required": false,
+        "_mergeSlotWithChildren": false,
+        "_proto": "55d30c4c4bdc2db4468b457e"
+      },
+      {
+        "_name": "mod_scope_000",
+        "_id": "65fb04a125679d933f00d007",
+        "_parent": "65fb023261d5829b2d090755",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "57ac965c24597706be5f975c",
+                "57aca93d2459771f2c7e26db",
+                "544a3f024bdc2d1d388b4568",
+                "544a3a774bdc2d3a388b4567",
+                "5d2dc3e548f035404a1a4798",
+                "57adff4f24597737f373b6e6",
+                "5c0517910db83400232ffee5",
+                "591c4efa86f7741030027726",
+                "570fd79bd2720bc7458b4583",
+                "570fd6c2d2720bc6458b457f",
+                "558022b54bdc2dac148b458d",
+                "5c07dd120db834001c39092d",
+                "5c0a2cec0db834001b7ce47d",
+                "58491f3324597764bc48fa02",
+                "584924ec24597768f12ae244",
+                "5b30b0dc5acfc400153b7124",
+                "6165ac8c290d254f5e6b2f6c",
+                "60a23797a37c940de7062d02",
+                "5d2da1e948f035477b1ce2ba",
+                "5c0505e00db834001b735073",
+                "609a63b6e2ff132951242d09",
+                "584984812459776a704a82a6",
+                "59f9d81586f7744c7506ee62",
+                "570fd721d2720bc5458b4596",
+                "57ae0171245977343c27bfcf",
+                "5d1b5e94d7ad1a2b865a96b0",
+                "609bab8b455afd752b2e6138",
+                "58d39d3d86f77445bb794ae7",
+                "616554fe50224f204c1da2aa",
+                "5c7d55f52e221644f31bff6a",
+                "616584766ef05c2ce828ef57",
+                "5b3b6dc75acfc47a8773fb1e",
+                "615d8d878004cc50514c3233",
+                "577d128124597739d65d0e56",
+                "5c064c400db834001d23f468",
+                "58d2664f86f7747fec5834f6",
+                "5c1cdd302e221602b3137250",
+                "61714b2467085e45ef140b2c",
+                "5b31163c5acfc400153b71cb",
+                "5a33b652c4a28232996e407c",
+                "5a33b2c9c4a282000c5a9511",
+                "59db7eed86f77461f8380365",
+                "5a1ead28fcdbcb001912fa9f",
+                "626bb8532c923541184624b4",
+                "63fc449f5bd61c6cf3784a88",
+                "6477772ea8a38bb2050ed4db",
+                "6478641c19d732620e045e17",
+                "64785e7c19d732620e045e15",
+                "65392f611406374f82152ba5",
+                "653931da5db71d30ab1d6296",
+                "655f13e0a246670fb0373245",
+                "62811f461d5df4475f46a332",
+                "5b2389515acfc4771e1be0c0",
+                "618b9643526131765025ab35",
+                "618bab21526131765025ab3f",
+                "5a37ca54c4a282000d72296a",
+                "57c69dd424597774c03b7bbc",
+                "5b3b99265acfc4704b4a1afb",
+                "5aa66a9be5b5b0214e506e89",
+                "5aa66c72e5b5b00016327c93",
+                "6171407e50224f204c1da3c5",
+                "61713cc4d8e3106d9806c109",
+                "6567e751a715f85433025998",
+                "5dff77c759400025ea5150cf",
+                "5c86592b2e2216000e69e77c",
+                "67641a851b2899700609901a"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_required": false,
+        "_mergeSlotWithChildren": false,
+        "_proto": "55d30c4c4bdc2db4468b457e"
+      },
+      {
+        "_id": "55d5a3074bdc2d61338b4574",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_stock_000",
+        "_parent": "5447a9cd4bdc2dbd208b4567",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "6aef47e75edb96f8c3e93263"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_proto": "55d30c4c4bdc2db4468b457e",
+        "_required": false
+      },
+      {
+        "_id": "5c0e2f26d174af02a9625118",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_handguard_000",
+        "_parent": "5c0e2f26d174af02a9625114",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "6aef3eea5edb96f8c3e93250"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_proto": "55d30c4c4bdc2db4468b457e",
+        "_required": true
+      },
+      {
+        "_id": "65fb023261d5829b2d090759",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_mount",
+        "_parent": "65fb023261d5829b2d090755",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "6aef42fb5edb96f8c3e93251"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_proto": "55d30c4c4bdc2db4468b457e",
+        "_required": false
+      }
+    ],
+    "Weight": 5.51,
+    "defMagType": "6aed9daf5c5911ba5980e5fd",
+    "Ergonomics": 33,
+    "SingleFireRate": 750,
+    "bFirerate": 750,
+    "AimPlane": 0.19,
+    "RecoilCamera": 0.052,
+    "RecoilForceBack": 510,
+    "RecoilForceUp": 112,
+    "RecolDispersion": 10,
+    "RecoilCategoryMultiplierHandRotation": 0.19,
+    "RecoilReturnSpeedHandRotation": 2.2,
+    "RecoilDampingHandRotation": 0.85,
+    "RecoilReturnPathDampingHandRotation": 0.55,
+    "RecoilReturnPathOffsetHandRotation": 0.015,
+    "RecoilStableIndexShot": 5,
+    "RecoilStableAngleIncreaseStep": 2.6,
+    "ProgressRecoilAngleOnStable": {
+        "x": 0,
+        "y": 27,
+        "z": 0
+    },
+    "DurabilityBurnRatio": 1.15,
+    "HeatFactorGun": 0.965,
+    "CoolFactorGun": 3.168,
+    "HeatFactorByShot": 1.15
+    },
+    "locales": {
+      "en": {
+        "name": "FN M240L 7.62x51 light machine gun",
+        "shortName": "M240L",
+        "description": "The M240L (M240 Lima), formerly designated as the M240E6, is the product of the M240B weight reduction program which reduces the weight of the existing M240B by 5.5 lb (2.5 kg).[22] To achieve 18% weight savings, the M240L incorporates titanium construction and alternative manufacturing methods for fabricating major components. The resulting improvements reduced the soldier's combat load while allowing easier handling and movement of the machine gun. The M240L may replace the M240B in U.S. Army service. It was type classified in the fourth quarter of fiscal year 2010"
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "fleaPriceRoubles": 472562,
+    "handbookPriceRoubles": 472562,
+    "addtoTraders": false,
+    "masteries": true,
+    "addWeaponPreset": true,
+    "weaponPresets": [
+      {
+        "_id": "6af0738296996125bc0816b4",
+        "_type": "Preset",
+        "_changeWeaponName": false,
+        "_name": "m240l",
+        "_parent": "6af0738296996125bc0816b5",
+        "_items": [
+          {
+            "_id": "6af0738296996125bc0816b5",
+            "_tpl": "6aed9c655c5911ba5980e5fb",
+            "upd": {
+              "Repairable": {
+                "Durability": 100,
+                "MaxDurability": 100
+              },
+              "FireMode": {
+                "FireMode": "fullauto"
+              }
+            }
+          },
+          {
+            "_id": "6af0737f96996125bc08169a",
+            "_tpl": "6aed9daf5c5911ba5980e5fd",
+            "parentId": "6af0738296996125bc0816b5",
+            "slotId": "mod_magazine"
+          },
+          {
+            "_id": "6af0737f96996125bc08169b",
+            "_tpl": "6aef454f5edb96f8c3e93255",
+            "parentId": "6af0738296996125bc0816b5",
+            "slotId": "mod_barrel_000"
+          },
+          {
+            "_id": "6af0737f96996125bc08169c",
+            "_tpl": "6aef481e5edb96f8c3e93265",
+            "parentId": "6af0738296996125bc0816b5",
+            "slotId": "mod_sight_rear_000",
+            "upd": {
+              "Sight": {
+                "ScopesCurrentCalibPointIndexes": [
+                  0
+                ],
+                "ScopesSelectedModes": [
+                  0
+                ],
+                "SelectedScope": 0,
+                "ScopeZoomValue": 0
+              }
+            }
+          },
+          {
+            "_id": "6af0737f96996125bc08169d",
+            "_tpl": "6aef47e75edb96f8c3e93263",
+            "parentId": "6af0738296996125bc0816b5",
+            "slotId": "mod_stock_000"
+          },
+          {
+            "_id": "6af0737f96996125bc08169e",
+            "_tpl": "6aef3eea5edb96f8c3e93250",
+            "parentId": "6af0738296996125bc0816b5",
+            "slotId": "mod_handguard_000"
+          },
+          {
+            "_id": "6af0737f96996125bc08169f",
+            "_tpl": "6aef45c55edb96f8c3e93257",
+            "parentId": "6af0737f96996125bc08169b",
+            "slotId": "mod_muzzle"
+          },
+          {
+            "_id": "6af0737f96996125bc0816a0",
+            "_tpl": "6aef44f35edb96f8c3e93253",
+            "parentId": "6af0737f96996125bc08169b",
+            "slotId": "mod_sight_front",
+            "upd": {
+              "Sight": {
+                "ScopesCurrentCalibPointIndexes": [
+                  0
+                ],
+                "ScopesSelectedModes": [
+                  0
+                ],
+                "SelectedScope": 0,
+                "ScopeZoomValue": 0
+              }
+            }
+          },
+          {
+            "_id": "6af0737f96996125bc0816a1",
+            "_tpl": "6aef6efa5edb96f8c3e93267",
+            "parentId": "6af0737f96996125bc08169b",
+            "slotId": "mod_bipod"
+          }
+        ],
+        "_encyclopedia": "6aed9c655c5911ba5980e5fb"
+      }
+    ],
+    "traders": {
+      "PRAPOR": {
+        "6aed9c655c5911ba5980e5fc": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 54677,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    },
+    "staticLootContainers": [],
+    "masterySections": [
+      {
+        "Level2": 600,
+        "Level3": 1300,
+        "Name": "M240L",
+        "Templates": [
+          "6aed9c655c5911ba5980e5fb"
+        ]
+      }
+    ]
+  },
+  "69f72eb99e61b935ba556ef6": {
+    "itemTplToClone": "660ea4453786cc0af808a1be",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Mods/M240L/m240l_100rd_mag.bundle",
+        "rcid": ""
+      },
+    "Ergonomics": -20,
+    "ExtraSizeDown": 1,
+    "Height": 2,
+    "MalfunctionChance": 0.01,
+    "Weight": 0.48,
+    "Cartridges": [
+      {
+        "_id": "660ea4453786cc0af808a1bf",
+        "_max_count": 100,
+        "_name": "cartridges",
+        "_parent": "660ea4453786cc0af808a1be",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "5a6086ea4f39f99cd479502f",
+                "5a608bf24f39f98ffc77720e",
+                "58dd3ad986f77403051cba8f",
+                "5e023e53d4353e3302577c4c",
+                "5efb0c1bd79ff02a1f5e68d9",
+                "5e023e6e34d52a55c3304f71",
+                "5e023e88277cce2b522ff2b1",
+                "6768c25aa7b238f14a08d3f6"
+              ]
+            }
+          ]
+        },
+        "_proto": "5748538b2459770af276a261"
+      }
+    ]
+    },
+    "locales": {
+      "en": {
+        "name": "M240L 7.62x51 100-round magazine",
+        "shortName": "M240L",
+        "description": "A 100-round magazine for the M240L 7.62x51 machine gun."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_magazine"
+    ],
+    "fleaPriceRoubles": 5237,
+    "handbookPriceRoubles": 4000,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 1
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 1
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 1
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 1
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 1
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 1
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "PEACEKEEPER": {
+        "69f72eb99e61b935ba556ef7": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 89,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6aed9daf5c5911ba5980e5fd": {
+    "itemTplToClone": "660ea4453786cc0af808a1be",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Mods/M240L/m240l_75rd_mag.bundle",
+        "rcid": ""
+      },
+    "_max_count": 75,
+    "Ergonomics": -15,
+    "ExtraSizeDown": 1,
+    "Height": 2,
+    "MalfunctionChance": 0.01,
+    "Weight": 0.38,
+    "Cartridges": [
+      {
+        "_id": "660ea4453786cc0af808a1bf",
+        "_max_count": 75,
+        "_name": "cartridges",
+        "_parent": "660ea4453786cc0af808a1be",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "5a6086ea4f39f99cd479502f",
+                "5a608bf24f39f98ffc77720e",
+                "58dd3ad986f77403051cba8f",
+                "5e023e53d4353e3302577c4c",
+                "5efb0c1bd79ff02a1f5e68d9",
+                "5e023e6e34d52a55c3304f71",
+                "5e023e88277cce2b522ff2b1",
+                "6768c25aa7b238f14a08d3f6"
+              ]
+            }
+          ]
+        },
+        "_proto": "5748538b2459770af276a261"
+      }
+    ]
+    },
+    "locales": {
+      "en": {
+        "name": "M240L 7.62x51 75-round magazine",
+        "shortName": "M240L",
+        "description": "A 75-round magazine for the M240L 7.62x51 machine gun."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_magazine"
+    ],
+    "fleaPriceRoubles": 5237,
+    "handbookPriceRoubles": 4000,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 1
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 1
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 1
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 1
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 1
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 1
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "PEACEKEEPER": {
+        "6aed9daf5c5911ba5980e5fe": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 89,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6aef3eea5edb96f8c3e93250": {
+    "itemTplToClone": "66012d003dff5074ed002e2c",
+    "parentId": "55818a104bdc2db9688b4569",
+    "handbookParentId": "5b5f75e486f77447ec5d7712",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Mods/M240L/m240l_handguard.bundle",
+        "rcid": ""
+      },
+      "Slots": [
+      {
+        "_id": "55f57a5d4bdc2d972b8b4571",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_mount_000",
+        "_parent": "55d459824bdc2d892f8b4573",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "5a800961159bd4315e3a1657",
+                "57fd23e32459772d0805bcf1",
+                "544909bb4bdc2d6f028b4577",
+                "5c06595c0db834001a66af6c",
+                "5cc9c20cd7f00c001336c65d",
+                "5d2369418abbc306c62e0c80",
+                "5b07dd285acfc4001754240d",
+                "56def37dd2720bec348b456a",
+                "5a7b483fe899ef0016170d15",
+                "61605d88ffa6e502ac5e7eeb",
+                "5a5f1ce64f39f90b401987bc",
+                "560d657b4bdc2da74d8b4572",
+                "5b3a337e5acfc4704b4a19a0",
+                "5c5952732e2216398b5abda2",
+                "57d17e212459775a1179a0f5",
+                "6267c6396b642f77f56f5c1c",
+                "6272370ee4013c5d7e31f418",
+                "6272379924e29f06af4d5ecb",
+                "626becf9582c3e319310b837",
+                "644a3df63b0b6f03e101e065",
+                "646f6322f43d0c5d62063715"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_proto": "55d30c4c4bdc2db4468b457e",
+        "_required": false
+      },
+      {
+        "_id": "55f57a5d4bdc2d972b8b4571",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_mount_001",
+        "_parent": "55d459824bdc2d892f8b4573",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "5a800961159bd4315e3a1657",
+                "57fd23e32459772d0805bcf1",
+                "544909bb4bdc2d6f028b4577",
+                "5c06595c0db834001a66af6c",
+                "5cc9c20cd7f00c001336c65d",
+                "5d2369418abbc306c62e0c80",
+                "5b07dd285acfc4001754240d",
+                "56def37dd2720bec348b456a",
+                "5a7b483fe899ef0016170d15",
+                "61605d88ffa6e502ac5e7eeb",
+                "5a5f1ce64f39f90b401987bc",
+                "560d657b4bdc2da74d8b4572",
+                "5b3a337e5acfc4704b4a19a0",
+                "5c5952732e2216398b5abda2",
+                "57d17e212459775a1179a0f5",
+                "6267c6396b642f77f56f5c1c",
+                "6272370ee4013c5d7e31f418",
+                "6272379924e29f06af4d5ecb",
+                "626becf9582c3e319310b837",
+                "644a3df63b0b6f03e101e065",
+                "646f6322f43d0c5d62063715"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_proto": "55d30c4c4bdc2db4468b457e",
+        "_required": false
+      }
+      ],
+    "CoolFactor": 1.00,
+    "Ergonomics": 7,
+    "HeatFactor": 0.98,
+    "Recoil": -4,
+    "Weight": 0.55
+    },
+    "locales": {
+      "en": {
+        "name": "M240L handguard",
+        "shortName": "M240L",
+        "description": "The standard issue handguard for the M240L, Produced by FN Herstal"
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+      "mod_handguard"
+    ],
+    "addtoTraders": true,
+    "fleaPriceRoubles": 8567,
+    "handbookPriceRoubles": 6432,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 7
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 5
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 1
+      }
+    ],
+    "traders": {
+      "PEACEKEEPER": {
+        "6aef3eea5edb96f8c3e9324f": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 2
+          },
+          "barters": [
+            {
+              "count": 134,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6aef42fb5edb96f8c3e93251": {
+    "itemTplToClone": "637f57b78d137b27f70c496a",
+    "parentId": "55818a104bdc2db9688b4569",
+    "handbookParentId": "5b5f75e486f77447ec5d7712",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Mods/M240L/m240l_grip_mount.bundle",
+        "rcid": ""
+      },
+      "Slots": [
+      {
+        "_id": "637f57b78d137b27f70c496d",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_foregrip",
+        "_parent": "637f57b78d137b27f70c496a",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "5c7fc87d2e221644f31c0298",
+                "5cda9bcfd7f00c0c0b53e900",
+                "59f8a37386f7747af3328f06",
+                "619386379fb0c665d5490dbe",
+                "5c87ca002e221600114cb150",
+                "588226d124597767ad33f787",
+                "588226dd24597767ad33f789",
+                "588226e62459776e3e094af7",
+                "588226ef24597767af46e39c",
+                "59fc48e086f77463b1118392",
+                "5fce0cf655375d18a253eff0",
+                "5cf4fb76d7f00c065703d3ac",
+                "5b057b4f5acfc4771e1bd3e9",
+                "5c791e872e2216001219c40a",
+                "558032614bdc2de7118b4585",
+                "58c157be86f77403c74b2bb6",
+                "5f6340d3ca442212f4047eb2",
+                "591af28e86f77414a27a9e1d",
+                "5c1cd46f2e22164bef5cfedb",
+                "5c1bc4812e22164bef5cfde7",
+                "5c1bc5612e221602b5429350",
+                "5c1bc5af2e221602b412949b",
+                "5c1bc5fb2e221602b1779b32",
+                "5c1bc7432e221602b412949d",
+                "5c1bc7752e221602b1779b34",
+                "64806bdd26c80811d408d37a",
+                "64807a29e5ffe165600abc97",
+                "648067db042be0705c0b3009",
+                "65169d5b30425317755f8e25",
+                "655dccfdbdcc6b5df71382b6",
+                "655df24fdf80b12750626d0a",
+                "661e52e29c8b4dadef008577",
+                "661e53149c8b4dadef008579",
+                "58c157c886f774032749fb06",
+                "661e52415be02310ed07a07a",
+                "661e52b5b099f32c28003586"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_proto": "55d30c4c4bdc2db4468b457e",
+        "_required": false
+      }
+      ],
+    "CoolFactor": 1.00,
+    "Ergonomics": 1,
+    "HeatFactor": 1.00,
+    "Recoil": 0,
+    "Weight": 0.080,
+    "Width": 1,
+    "Height": 1
+    },
+    "locales": {
+      "en": {
+        "name": "M240L Grip Mount",
+        "shortName": "M240L",
+        "description": "Grip mount for the M240L, Produced by FN Herstal"
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+      "mod_handguard"
+    ],
+    "addtoTraders": true,
+    "fleaPriceRoubles": 8567,
+    "handbookPriceRoubles": 6432,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 7
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 5
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 1
+      }
+    ],
+    "traders": {
+      "PEACEKEEPER": {
+        "6aef42fb5edb96f8c3e93252": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 2
+          },
+          "barters": [
+            {
+              "count": 134,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6aef44f35edb96f8c3e93253": {
+    "itemTplToClone": "6601268bc752a02bbe05e686",
+    "parentId": "55818ac54bdc2d5b648b456e",
+    "handbookParentId": "5b5f746686f77447ec5d7708",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Mods/M240L/m240l_front_sight.bundle",
+        "rcid": ""
+      },
+    "Accuracy": 0,
+    "Ergonomics": 0,
+    "Recoil": 0,
+    "Weight": 0.090,
+    "Width": 1,
+    "Height": 1,
+      "ExaminedByDefault": true
+    },
+    "locales": {
+      "en": {
+        "name": "M240L Front Sight",
+        "shortName": "M240L FS",
+        "description": "A front sight designed for the M240L machine gun, providing enhanced accuracy and target acquisition."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+      "mod_sight_front"
+    ],
+    "fleaPriceRoubles": 424,
+    "handbookPriceRoubles": 324,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 20
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 20
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 20
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 20
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 20
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 20
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "PEACEKEEPER": {
+        "6aef44f35edb96f8c3e93254": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 7,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": [
+      {
+        "Name": "M4",
+        "Templates": [
+          "4b81488c78c8a8ac7d37f9b9"
+        ]
+      }
+    ]
+  },
+  "6aef481e5edb96f8c3e93265": {
+    "itemTplToClone": "6601265f98a610c1aa0ea637",
+    "parentId": "55818ac54bdc2d5b648b456e",
+    "handbookParentId": "5b5f746686f77447ec5d7708",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Mods/M240L/m240l_rear_sight.bundle",
+        "rcid": ""
+      },
+    "Accuracy": 0,
+    "Ergonomics": 0,
+    "Recoil": 0,
+    "Weight": 0.100,
+    "Width": 1,
+    "Height": 1,
+      "ExaminedByDefault": true
+    },
+    "locales": {
+      "en": {
+        "name": "M240L Rear Sight",
+        "shortName": "M240L RS",
+        "description": "A rear sight designed for the M240L machine gun, providing enhanced accuracy and target acquisition."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+      "mod_sight_front"
+    ],
+    "fleaPriceRoubles": 424,
+    "handbookPriceRoubles": 324,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 20
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 20
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 20
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 20
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 20
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 20
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "PEACEKEEPER": {
+        "6aef481e5edb96f8c3e93266": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 7,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": [
+      {
+        "Name": "M4",
+        "Templates": [
+          "4b81488c78c8a8ac7d37f9b9"
+        ]
+      }
+    ]
+  },
+  "6aef45c55edb96f8c3e93257": {
+    "itemTplToClone": "5a34fd2bc4a282329a73b4c5",
+    "parentId": "550aa4bf4bdc2dd6348b456b",
+    "handbookParentId": "5b5f724c86f774093f2ecf15",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Mods/M240L/m240l_muzzlebrake.bundle",
+        "rcid": ""
+      },
+    "Slots": [
+    ],
+    "Accuracy": 2,
+    "CoolFactor": 1.00,
+    "DurabilityBurnModificator": 0.98,
+    "Ergonomics": -2,
+    "HeatFactor": 0.99,
+    "Recoil": -8,
+    "Velocity": 0,
+    "Weight": 0.160,
+    "Width": 1,
+    "Height": 1
+    },
+    "locales": {
+      "en": {
+        "name": "M240L 7.62x51 flash hider",
+        "shortName": "M240L",
+        "description": "A standard-issue flash hider for the M240L. Manufactured by Fabrique Nationale."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_muzzle"
+    ],
+    "fleaPriceRoubles": 11800,
+    "handbookPriceRoubles": 7532,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 1
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 1
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 1
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 1
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 1
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 1
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "PRAPOR": {
+        "6aef45c55edb96f8c3e93258": {
+          "barterSettings": {
+            "loyalLevel": 4,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 13452,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": [
+      {
+        "Name": "M4",
+        "Templates": [
+          "4b81488c78c8a8ac7d37f9b9"
+        ]
+      }
+    ]
+  },
+  "6aef46005edb96f8c3e93259": {
+    "itemTplToClone": "5fbe7618d6fa9c00c571bb6c",
+    "parentId": "550aa4cd4bdc2dd8348b456c",
+    "handbookParentId": "5b5f731a86f774093e6cb4f9",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Mods/M240L/m240l_mxs_silencer.bundle",
+        "rcid": ""
+      },
+    "Slots": [
+    ],
+    "Accuracy": 0,
+    "DurabilityBurnModificator": 1.35,
+    "Ergonomics": -25,
+    "HeatFactor": 1.18,
+    "Loudness": -38,
+    "Recoil": -9,
+    "Velocity": 0.8,
+    "Weight": 0.70,
+    "Width": 2,
+    "Height": 1,
+    "ExtraSizeForceAdd": true,
+    "ExtraSizeLeft": 1
+    },
+    "locales": {
+      "en": {
+        "name": "Whistler Ordinance M240L 7.62x51 sound suppressor",
+        "shortName": "WO",
+        "description": "A Grade 5 titanium sound suppressor designed for use with .308/7.62/300BLK barrels, manufactured by Whistler Ordinance"
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_muzzle"
+    ],
+    "fleaPriceRoubles": 61500,
+    "handbookPriceRoubles": 61500,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 1
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 1
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 1
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 1
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 1
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 1
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "PRAPOR": {
+        "6aef46005edb96f8c3e9325a": {
+          "barterSettings": {
+            "loyalLevel": 4,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 67831,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": [
+      {
+        "Name": "M4",
+        "Templates": [
+          "4b81488c78c8a8ac7d37f9b9"
+        ]
+      }
+    ]
+  },
+  "6aef46d25edb96f8c3e9325b": {
+    "itemTplToClone": "5fbe7618d6fa9c00c571bb6c",
+    "parentId": "550aa4cd4bdc2dd8348b456c",
+    "handbookParentId": "5b5f731a86f774093e6cb4f9",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Mods/M240L/m240l_saimg_silencer.bundle",
+        "rcid": ""
+      },
+    "Slots": [
+    ],
+    "Accuracy": 0,
+    "DurabilityBurnModificator": 1.35,
+    "Ergonomics": -23,
+    "HeatFactor": 1.16,
+    "Loudness": -37,
+    "Recoil": -9,
+    "Velocity": 0.8,
+    "Weight": 0.68,
+    "Width": 2,
+    "Height": 1,
+    "ExtraSizeForceAdd": true,
+    "ExtraSizeLeft": 1
+    },
+    "locales": {
+      "en": {
+        "name": "Whistler Ordinance M240L SAIMG 7.62x51 sound suppressor",
+        "shortName": "WO",
+        "description": "Sound suppressor designed for use with .308/7.62/300BLK barrels, manufactured by Whistler Ordinance"
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_muzzle"
+    ],
+    "fleaPriceRoubles": 57500,
+    "handbookPriceRoubles": 57500,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 1
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 1
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 1
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 1
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 1
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 1
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "PRAPOR": {
+        "6aef46d25edb96f8c3e9325c": {
+          "barterSettings": {
+            "loyalLevel": 4,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 62311,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": [
+      {
+        "Name": "M4",
+        "Templates": [
+          "4b81488c78c8a8ac7d37f9b9"
+        ]
+      }
+    ]
+  },
+  "6aef454f5edb96f8c3e93255": {
+    "itemTplToClone": "66225d88a1c7e3b81600c76f",
+    "parentId": "555ef6e44bdc2de9068b457e",
+    "handbookParentId": "5b5f75c686f774094242f19f",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Mods/M240L/m240l_short_barrel.bundle",
+        "rcid": ""
+      },
+    "CenterOfImpact": 0.038,
+    "CoolFactor": 0.920,
+    "DurabilityBurnModificator": 1.00,
+    "Ergonomics": -9,
+    "HeatFactor": 0.900,
+    "Recoil": -7,
+    "Velocity": -1,
+    "Weight": 2.30,
+    "Slots": [
+      {
+        "_id": "66012788c752a02bbe05e68f",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_muzzle",
+        "_parent": "66012788c752a02bbe05e68e",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "612e0d3767085e45ef14057f",
+                "5b7d693d5acfc43bca706a3d",
+                "5a34fd2bc4a282329a73b4c5",
+                "6065c6e7132d4d12c81fd8e1",
+                "5d1f819086f7744b355c219b",
+                "5dcbe965e4ed22586443a79d",
+                "5d026791d7ad1a04a067ea63",
+                "5dfa3cd1b33c0951220c079b",
+                "6130c43c67085e45ef1405a1",
+                "5cdd7685d7f00c000f260ed2",
+                "5c878e9d2e2216000f201903",
+                "5d02677ad7ad1a04a15c0f95",
+                "5bbdb8bdd4351e4502011460",
+                "5cdd7693d7f00c0010373aa5",
+                "607ffb988900dc2d9a55b6e4",
+                "615d8eb350224f204c1da1cf",
+                "612e0e3c290d254f5e6b291d",
+                "5d443f8fa4b93678dd4a01aa",
+                "5c7954d52e221600106f4cc7",
+                "5fbc22ccf24b94483f726483",
+                "59bffc1f86f77435b128b872",
+                "5cf78496d7f00c065703d6ca",
+                "5fbe7618d6fa9c00c571bb6c",
+                "628a66b41d5e41750e314f34",
+                "6601281fc752a02bbe05e696",
+                "66012a1d3dff5074ed002e2a",
+                "6642f63667f5cb56a00662eb"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_proto": "55d30c4c4bdc2db4468b457e",
+        "_required": false
+      },
+      {
+        "_id": "66012788c752a02bbe05e690",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_sight_front",
+        "_parent": "66012788c752a02bbe05e68e",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "6aef44f35edb96f8c3e93253"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_proto": "55d30c4c4bdc2db4468b457e",
+        "_required": false
+      },
+      {
+        "_id": "684741fc8c438ce085b5ee40",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_bipod",
+        "_parent": "66e718dc498d978477e0ba75",
+        "_props": {
+          "filters": [
+            {
+              "AnimationIndex": -1,
+              "Filter": [
+                "6aef6efa5edb96f8c3e93267"
+              ]
+            }
+          ]
+        },
+        "_proto": "55d30c394bdc2dae468b4577",
+        "_required": false
+      }
+    ]
+    },
+    "locales": {
+      "en": {
+        "name": "FN M240L 7.62x51 475mm barrel",
+        "shortName": "M240L 17",
+        "description": "A high-quality barrel for the FN M240L, designed for improved accuracy and performance."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+      "mod_barrel"
+    ],
+    "addtoTraders": true,
+    "fleaPriceRoubles": 31623,
+    "handbookPriceRoubles": 24600,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 7
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 5
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 1
+      }
+    ],
+    "traders": {
+      "PEACEKEEPER": {
+        "6aef454f5edb96f8c3e93256": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 391,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6aef47215edb96f8c3e9325d": {
+    "itemTplToClone": "6601279cc752a02bbe05e692",
+    "parentId": "555ef6e44bdc2de9068b457e",
+    "handbookParentId": "5b5f75c686f774094242f19f",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Mods/M240L/m240l_long_barrel.bundle",
+        "rcid": ""
+      },
+    "CenterOfImpact": 0.031,
+    "CoolFactor": 0.900,
+    "DurabilityBurnModificator": 1.00,
+    "Ergonomics": -15,
+    "HeatFactor": 0.830,
+    "Recoil": -13,
+    "Velocity": 1,
+    "Weight": 2.50,
+    "Slots": [
+      {
+        "_id": "66012788c752a02bbe05e68f",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_muzzle",
+        "_parent": "66012788c752a02bbe05e68e",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "612e0d3767085e45ef14057f",
+                "5b7d693d5acfc43bca706a3d",
+                "5a34fd2bc4a282329a73b4c5",
+                "6065c6e7132d4d12c81fd8e1",
+                "5d1f819086f7744b355c219b",
+                "5dcbe965e4ed22586443a79d",
+                "5d026791d7ad1a04a067ea63",
+                "5dfa3cd1b33c0951220c079b",
+                "6130c43c67085e45ef1405a1",
+                "5cdd7685d7f00c000f260ed2",
+                "5c878e9d2e2216000f201903",
+                "5d02677ad7ad1a04a15c0f95",
+                "5bbdb8bdd4351e4502011460",
+                "5cdd7693d7f00c0010373aa5",
+                "607ffb988900dc2d9a55b6e4",
+                "615d8eb350224f204c1da1cf",
+                "612e0e3c290d254f5e6b291d",
+                "5d443f8fa4b93678dd4a01aa",
+                "5c7954d52e221600106f4cc7",
+                "5fbc22ccf24b94483f726483",
+                "59bffc1f86f77435b128b872",
+                "5cf78496d7f00c065703d6ca",
+                "5fbe7618d6fa9c00c571bb6c",
+                "628a66b41d5e41750e314f34",
+                "6601281fc752a02bbe05e696",
+                "66012a1d3dff5074ed002e2a",
+                "6642f63667f5cb56a00662eb"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_proto": "55d30c4c4bdc2db4468b457e",
+        "_required": false
+      },
+      {
+        "_id": "66012788c752a02bbe05e690",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_sight_front",
+        "_parent": "66012788c752a02bbe05e68e",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "6aef44f35edb96f8c3e93253"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_proto": "55d30c4c4bdc2db4468b457e",
+        "_required": false
+      },
+      {
+        "_id": "684741fc8c438ce085b5ee40",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_bipod",
+        "_parent": "66e718dc498d978477e0ba75",
+        "_props": {
+          "filters": [
+            {
+              "AnimationIndex": -1,
+              "Filter": [
+                "6aef6efa5edb96f8c3e93267"
+              ]
+            }
+          ]
+        },
+        "_proto": "55d30c394bdc2dae468b4577",
+        "_required": false
+      }
+    ]
+    },
+    "locales": {
+      "en": {
+        "name": "FN M240L 7.62x51 550mm barrel",
+        "shortName": "M240L 21",
+        "description": "A high-quality barrel for the FN M240L, designed for improved accuracy and performance."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+      "mod_barrel"
+    ],
+    "addtoTraders": true,
+    "fleaPriceRoubles": 31623,
+    "handbookPriceRoubles": 24600,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 7
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 5
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 1
+      }
+    ],
+    "traders": {
+      "PEACEKEEPER": {
+        "6aef47215edb96f8c3e9325e": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 391,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6aef477b5edb96f8c3e9325f": {
+    "itemTplToClone": "66012788c752a02bbe05e68e",
+    "parentId": "555ef6e44bdc2de9068b457e",
+    "handbookParentId": "5b5f75c686f774094242f19f",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Mods/M240L/m240l_short_heavy_barrel.bundle",
+        "rcid": ""
+      },
+    "CenterOfImpact": 0.034,
+    "CoolFactor": 0.950,
+    "DurabilityBurnModificator": 0.95,
+    "Ergonomics": -13,
+    "HeatFactor": 0.850,
+    "Recoil": -10,
+    "Velocity": -1,
+    "Weight": 2.65,
+    "Slots": [
+      {
+        "_id": "66012788c752a02bbe05e68f",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_muzzle",
+        "_parent": "66012788c752a02bbe05e68e",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "612e0d3767085e45ef14057f",
+                "5b7d693d5acfc43bca706a3d",
+                "5a34fd2bc4a282329a73b4c5",
+                "6065c6e7132d4d12c81fd8e1",
+                "5d1f819086f7744b355c219b",
+                "5dcbe965e4ed22586443a79d",
+                "5d026791d7ad1a04a067ea63",
+                "5dfa3cd1b33c0951220c079b",
+                "6130c43c67085e45ef1405a1",
+                "5cdd7685d7f00c000f260ed2",
+                "5c878e9d2e2216000f201903",
+                "5d02677ad7ad1a04a15c0f95",
+                "5bbdb8bdd4351e4502011460",
+                "5cdd7693d7f00c0010373aa5",
+                "607ffb988900dc2d9a55b6e4",
+                "615d8eb350224f204c1da1cf",
+                "612e0e3c290d254f5e6b291d",
+                "5d443f8fa4b93678dd4a01aa",
+                "5c7954d52e221600106f4cc7",
+                "5fbc22ccf24b94483f726483",
+                "59bffc1f86f77435b128b872",
+                "5cf78496d7f00c065703d6ca",
+                "5fbe7618d6fa9c00c571bb6c",
+                "628a66b41d5e41750e314f34",
+                "6601281fc752a02bbe05e696",
+                "66012a1d3dff5074ed002e2a",
+                "6642f63667f5cb56a00662eb"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_proto": "55d30c4c4bdc2db4468b457e",
+        "_required": false
+      },
+      {
+        "_id": "66012788c752a02bbe05e690",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_sight_front",
+        "_parent": "66012788c752a02bbe05e68e",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "6aef44f35edb96f8c3e93253"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_proto": "55d30c4c4bdc2db4468b457e",
+        "_required": false
+      },
+      {
+        "_id": "684741fc8c438ce085b5ee40",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_bipod",
+        "_parent": "66e718dc498d978477e0ba75",
+        "_props": {
+          "filters": [
+            {
+              "AnimationIndex": -1,
+              "Filter": [
+                "6aef6efa5edb96f8c3e93267"
+              ]
+            }
+          ]
+        },
+        "_proto": "55d30c394bdc2dae468b4577",
+        "_required": false
+      }
+    ]
+    },
+    "locales": {
+      "en": {
+        "name": "FN M240L 7.62x51 475mm Heavy barrel",
+        "shortName": "M240L 17",
+        "description": "A high-quality barrel for the FN M240L, designed for improved accuracy and performance."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+      "mod_barrel"
+    ],
+    "addtoTraders": true,
+    "fleaPriceRoubles": 31623,
+    "handbookPriceRoubles": 24600,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 7
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 5
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 1
+      }
+    ],
+    "traders": {
+      "PEACEKEEPER": {
+        "6aef477b5edb96f8c3e93260": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 391,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6aef47955edb96f8c3e93261": {
+    "itemTplToClone": "6601279cc752a02bbe05e692",
+    "parentId": "555ef6e44bdc2de9068b457e",
+    "handbookParentId": "5b5f75c686f774094242f19f",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Mods/M240L/m240l_long_heavy_barrel.bundle",
+        "rcid": ""
+      },
+    "CenterOfImpact": 0.029,
+    "CoolFactor": 0.950,
+    "DurabilityBurnModificator": 0.95,
+    "Ergonomics": -19,
+    "HeatFactor": 0.800,
+    "Recoil": -16,
+    "Velocity": 1,
+    "Weight": 2.85,
+    "Slots": [
+      {
+        "_id": "66012788c752a02bbe05e68f",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_muzzle",
+        "_parent": "66012788c752a02bbe05e68e",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "612e0d3767085e45ef14057f",
+                "5b7d693d5acfc43bca706a3d",
+                "5a34fd2bc4a282329a73b4c5",
+                "6065c6e7132d4d12c81fd8e1",
+                "5d1f819086f7744b355c219b",
+                "5dcbe965e4ed22586443a79d",
+                "5d026791d7ad1a04a067ea63",
+                "5dfa3cd1b33c0951220c079b",
+                "6130c43c67085e45ef1405a1",
+                "5cdd7685d7f00c000f260ed2",
+                "5c878e9d2e2216000f201903",
+                "5d02677ad7ad1a04a15c0f95",
+                "5bbdb8bdd4351e4502011460",
+                "5cdd7693d7f00c0010373aa5",
+                "607ffb988900dc2d9a55b6e4",
+                "615d8eb350224f204c1da1cf",
+                "612e0e3c290d254f5e6b291d",
+                "5d443f8fa4b93678dd4a01aa",
+                "5c7954d52e221600106f4cc7",
+                "5fbc22ccf24b94483f726483",
+                "59bffc1f86f77435b128b872",
+                "5cf78496d7f00c065703d6ca",
+                "5fbe7618d6fa9c00c571bb6c",
+                "628a66b41d5e41750e314f34",
+                "6601281fc752a02bbe05e696",
+                "66012a1d3dff5074ed002e2a",
+                "6642f63667f5cb56a00662eb"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_proto": "55d30c4c4bdc2db4468b457e",
+        "_required": false
+      },
+      {
+        "_id": "66012788c752a02bbe05e690",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_sight_front",
+        "_parent": "66012788c752a02bbe05e68e",
+        "_props": {
+          "filters": [
+            {
+              "Filter": [
+                "6aef44f35edb96f8c3e93253"
+              ],
+              "Shift": 0
+            }
+          ]
+        },
+        "_proto": "55d30c4c4bdc2db4468b457e",
+        "_required": false
+      },
+      {
+        "_id": "684741fc8c438ce085b5ee40",
+        "_mergeSlotWithChildren": false,
+        "_name": "mod_bipod",
+        "_parent": "66e718dc498d978477e0ba75",
+        "_props": {
+          "filters": [
+            {
+              "AnimationIndex": -1,
+              "Filter": [
+                "6aef6efa5edb96f8c3e93267"
+              ]
+            }
+          ]
+        },
+        "_proto": "55d30c394bdc2dae468b4577",
+        "_required": false
+      }
+    ]
+    },
+    "locales": {
+      "en": {
+        "name": "FN M240L 7.62x51 550mm Heavy barrel",
+        "shortName": "M240L 21",
+        "description": "A high-quality barrel for the FN M240L, designed for improved accuracy and performance."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+      "mod_barrel"
+    ],
+    "addtoTraders": true,
+    "fleaPriceRoubles": 31623,
+    "handbookPriceRoubles": 24600,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 7
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 5
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 1
+      }
+    ],
+    "traders": {
+      "PEACEKEEPER": {
+        "6aef47955edb96f8c3e93262": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 391,
+              "_tpl": "MONEY_DOLLARS"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6aef47e75edb96f8c3e93263": {
+    "itemTplToClone": "5d120a10d7ad1a4e1026ba85",
+    "parentId": "55818a594bdc2db9688b456a",
+    "handbookParentId": "5b5f757486f774093e6cb507",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Mods/M240L/m240l_stock.bundle",
+        "rcid": ""
+      },
+    "DurabilityBurnModificator": 0.98,
+    "Ergonomics": 6,
+    "Recoil": -18,
+    "Weight": 0.65,
+    "Slots": [
+    ]
+    },
+    "locales": {
+      "en": {
+        "name": "FN M240L Telescopic Stock",
+        "shortName": "M240L",
+        "description": "The telescoping stock for the FN M240L, manufactured by Fabrique Nationale."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "fleaPriceRoubles": 17094,
+    "handbookPriceRoubles": 8521,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 2
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 2
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 2
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 2
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 2
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 2
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "PRAPOR": {
+        "6aef47e75edb96f8c3e93264": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 17094,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    },
+    "masterySections": [
+      {
+        "Name": "M4",
+        "Templates": [
+          "4b81488c78c8a8ac7d37f9b9"
+        ]
+      }
+    ]
+  },
+  "6aef6efa5edb96f8c3e93267": {
+    "itemTplToClone": "56ea8222d2720b69698b4567",
+    "parentId": "55818afb4bdc2dde698b456d",
+    "handbookParentId": "5b5f71c186f77409407a7ec0",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "Mods/M240L/m240l_bipod.bundle",
+        "rcid": ""
+      },
+    "ConflictingItems": [
+                "5c7fc87d2e221644f31c0298",
+                "5cda9bcfd7f00c0c0b53e900",
+                "59f8a37386f7747af3328f06",
+                "619386379fb0c665d5490dbe",
+                "5c87ca002e221600114cb150",
+                "588226d124597767ad33f787",
+                "588226dd24597767ad33f789",
+                "588226e62459776e3e094af7",
+                "588226ef24597767af46e39c",
+                "59fc48e086f77463b1118392",
+                "5fce0cf655375d18a253eff0",
+                "5cf4fb76d7f00c065703d3ac",
+                "5b057b4f5acfc4771e1bd3e9",
+                "5c791e872e2216001219c40a",
+                "558032614bdc2de7118b4585",
+                "58c157be86f77403c74b2bb6",
+                "5f6340d3ca442212f4047eb2",
+                "591af28e86f77414a27a9e1d",
+                "5c1cd46f2e22164bef5cfedb",
+                "5c1bc4812e22164bef5cfde7",
+                "5c1bc5612e221602b5429350",
+                "5c1bc5af2e221602b412949b",
+                "5c1bc5fb2e221602b1779b32",
+                "5c1bc7432e221602b412949d",
+                "5c1bc7752e221602b1779b34",
+                "64806bdd26c80811d408d37a",
+                "64807a29e5ffe165600abc97",
+                "648067db042be0705c0b3009",
+                "65169d5b30425317755f8e25",
+                "655dccfdbdcc6b5df71382b6",
+                "655df24fdf80b12750626d0a",
+                "661e52e29c8b4dadef008577",
+                "661e53149c8b4dadef008579",
+                "58c157c886f774032749fb06",
+                "661e52415be02310ed07a07a",
+                "661e52b5b099f32c28003586"
+    ]
+    },
+    "locales": {
+      "en": {
+        "name": "FN M240 bipod",
+        "shortName": "M240",
+        "description": "A bipod for the FN M240 light machine gun"
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [
+      "mod_magazine"
+    ],
+    "fleaPriceRoubles": 2780,
+    "handbookPriceRoubles": 1233,
+    "addtoTraders": true,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 23
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 23
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 23
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 23
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 23
+      },
+      {
+        "containerName": "LOOTCONTAINER_WOODEN_CRATE",
+        "probability": 23
+      }
+    ],
+    "masteries": false,
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "PEACEKEEPER": {
+        "6aef6efa5edb96f8c3e93268": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 99
+          },
+          "barters": [
+            {
+              "count": 3452,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,283 @@
+{
+  "PEACEKEEPER": {
+  "items": [
+    {
+      "_id": "6af0738296996125bc0816a7",
+      "_tpl": "6ae5de556df76a29329f8652",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "StackObjectsCount": 1,
+        "UnlimitedCount": false,
+        "Repairable": {
+          "Durability": 100,
+          "MaxDurability": 100
+        },
+        "FireMode": {
+          "FireMode": "fullauto"
+        },
+        "BuyRestrictionMax": 3
+      }
+    },
+    {
+      "_id": "6ae7708d84453990bc69a46f",
+      "_tpl": "6ae5dee26df76a29329f8655",
+      "parentId": "6af0738296996125bc0816a7",
+      "slotId": "mod_magazine"
+    },
+    {
+      "_id": "6ae7708d84453990bc69a470",
+      "_tpl": "6ae73b96d2036bf42a79443f",
+      "parentId": "6af0738296996125bc0816a7",
+      "slotId": "mod_stock"
+    },
+    {
+      "_id": "6ae7708d84453990bc69a471",
+      "_tpl": "6ae73d7ad2036bf42a794445",
+      "parentId": "6af0738296996125bc0816a7",
+      "slotId": "mod_barrel_000"
+    },
+    {
+      "_id": "6ae7708d84453990bc69a472",
+      "_tpl": "6ae73061d2036bf42a794433",
+      "parentId": "6af0738296996125bc0816a7",
+      "slotId": "mod_handguard"
+    },
+    {
+      "_id": "6ae7708d84453990bc69a475",
+      "_tpl": "6ae73ce5d2036bf42a794443",
+      "parentId": "6ae7708d84453990bc69a471",
+      "slotId": "mod_muzzle"
+    },
+    {
+      "_id": "6ae7708d84453990bc69a476",
+      "_tpl": "6ae735ebd2036bf42a794435",
+      "parentId": "6ae7708d84453990bc69a471",
+      "slotId": "mod_sight_front",
+      "upd": {
+        "Sight": {
+          "ScopesCurrentCalibPointIndexes": [
+            0
+          ],
+          "ScopesSelectedModes": [
+            0
+          ],
+          "SelectedScope": 0,
+          "ScopeZoomValue": 0
+        }
+      }
+    },
+    {
+      "_id": "6ae7708d84453990bc69a477",
+      "_tpl": "6ae76d13d2036bf42a794447",
+      "parentId": "6ae7708d84453990bc69a471",
+      "slotId": "mod_bipod"
+    },
+    {
+      "_id": "6af0738296996125bc0816b1",
+      "_tpl": "6aed9c655c5911ba5980e5fb",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "StackObjectsCount": 1,
+        "UnlimitedCount": false,
+        "Repairable": {
+          "Durability": 100,
+          "MaxDurability": 100
+        },
+        "FireMode": {
+          "FireMode": "fullauto"
+        },
+        "BuyRestrictionMax": 2
+      }
+    },
+    {
+      "_id": "6af0737f96996125bc08169a",
+      "_tpl": "6aed9daf5c5911ba5980e5fd",
+      "parentId": "6af0738296996125bc0816b1",
+      "slotId": "mod_magazine"
+    },
+    {
+      "_id": "6af0737f96996125bc08169b",
+      "_tpl": "6aef454f5edb96f8c3e93255",
+      "parentId": "6af0738296996125bc0816b1",
+      "slotId": "mod_barrel_000"
+    },
+    {
+      "_id": "6af0737f96996125bc08169c",
+      "_tpl": "6aef481e5edb96f8c3e93265",
+      "parentId": "6af0738296996125bc0816b1",
+      "slotId": "mod_sight_rear_000",
+      "upd": {
+        "Sight": {
+          "ScopesCurrentCalibPointIndexes": [
+            0
+          ],
+          "ScopesSelectedModes": [
+            0
+          ],
+          "SelectedScope": 0,
+          "ScopeZoomValue": 0
+        }
+      }
+    },
+    {
+      "_id": "6af0737f96996125bc08169d",
+      "_tpl": "6aef47e75edb96f8c3e93263",
+      "parentId": "6af0738296996125bc0816b1",
+      "slotId": "mod_stock_000"
+    },
+    {
+      "_id": "6af0737f96996125bc08169e",
+      "_tpl": "6aef3eea5edb96f8c3e93250",
+      "parentId": "6af0738296996125bc0816b1",
+      "slotId": "mod_handguard_000"
+    },
+    {
+      "_id": "6af0737f96996125bc08169f",
+      "_tpl": "6aef45c55edb96f8c3e93257",
+      "parentId": "6af0737f96996125bc08169b",
+      "slotId": "mod_muzzle"
+    },
+    {
+      "_id": "6af0737f96996125bc0816a0",
+      "_tpl": "6aef44f35edb96f8c3e93253",
+      "parentId": "6af0737f96996125bc08169b",
+      "slotId": "mod_sight_front",
+      "upd": {
+        "Sight": {
+          "ScopesCurrentCalibPointIndexes": [
+            0
+          ],
+          "ScopesSelectedModes": [
+            0
+          ],
+          "SelectedScope": 0,
+          "ScopeZoomValue": 0
+        }
+      }
+    },
+    {
+      "_id": "6af0737f96996125bc0816a1",
+      "_tpl": "6aef6efa5edb96f8c3e93267",
+      "parentId": "6af0737f96996125bc08169b",
+      "slotId": "mod_bipod"
+    },
+    {
+      "_id": "6b00c4b5dd659929a85438e9",
+      "_tpl": "6af9f302ffb7535fc2a9a4db",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "StackObjectsCount": 1,
+        "UnlimitedCount": false,
+        "Repairable": {
+          "Durability": 100,
+          "MaxDurability": 100
+        },
+        "FireMode": {
+          "FireMode": "fullauto"
+        },
+        "BuyRestrictionMax": 1
+      }
+    },
+    {
+      "_id": "6b00c4b3dd659929a85438c9",
+      "_tpl": "6af9f353ffb7535fc2a9a4de",
+      "parentId": "6b00c4b5dd659929a85438e9",
+      "slotId": "mod_magazine"
+    },
+    {
+      "_id": "6b00c4b3dd659929a85438ca",
+      "_tpl": "6b00a8e4ecb49e7f9c15bca9",
+      "parentId": "6b00c4b5dd659929a85438e9",
+      "slotId": "mod_stock"
+    },
+    {
+      "_id": "6b00c4b3dd659929a85438cb",
+      "_tpl": "6b00a74fecb49e7f9c15bca5",
+      "parentId": "6b00c4b5dd659929a85438e9",
+      "slotId": "mod_barrel_000"
+    },
+    {
+      "_id": "6b00c4b3dd659929a85438cc",
+      "_tpl": "6b00a864ecb49e7f9c15bca7",
+      "parentId": "6b00c4b5dd659929a85438e9",
+      "slotId": "mod_sight_rear",
+      "upd": {
+        "Sight": {
+          "ScopesCurrentCalibPointIndexes": [
+            0
+          ],
+          "ScopesSelectedModes": [
+            0
+          ],
+          "SelectedScope": 0,
+          "ScopeZoomValue": 0
+        }
+      }
+    },
+    {
+      "_id": "6b00c4b3dd659929a85438cd",
+      "_tpl": "6b00a919ecb49e7f9c15bcab",
+      "parentId": "6b00c4b3dd659929a85438cb",
+      "slotId": "mod_muzzle"
+    },
+    {
+      "_id": "6b00c4b3dd659929a85438ce",
+      "_tpl": "6b00a6baecb49e7f9c15bca1",
+      "parentId": "6b00c4b3dd659929a85438cb",
+      "slotId": "mod_sight_front",
+      "upd": {
+        "Sight": {
+          "ScopesCurrentCalibPointIndexes": [
+            0
+          ],
+          "ScopesSelectedModes": [
+            0
+          ],
+          "SelectedScope": 0,
+          "ScopeZoomValue": 0
+        }
+      }
+    },
+    {
+      "_id": "6b00c4b3dd659929a85438cf",
+      "_tpl": "6afc50b8aea68d02ca5f1f25",
+      "parentId": "6b00c4b3dd659929a85438cb",
+      "slotId": "mod_bipod"
+    }
+  ],
+  "barter_scheme": {
+    "6af0738296996125bc0816a7": [
+      [
+        {
+          "count": 1635,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6af0738296996125bc0816b1": [
+      [
+        {
+          "count": 2361,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b00c4b5dd659929a85438e9": [
+      [
+        {
+          "count": 1646,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ]
+  },
+  "loyal_level_items": {
+    "6af0738296996125bc0816a7": 4,
+    "6af0738296996125bc0816b1": 4,
+    "6b00c4b5dd659929a85438e9": 4
+  }
+  }
+}

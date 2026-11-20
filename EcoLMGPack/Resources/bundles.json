@@ -1,0 +1,366 @@
+{
+    "manifest": [
+        {
+            "key": "Mods/MG4/weapon_mg4_container.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "assets/content/weapons/weapon_root_anim_fix.bundle",
+                "assets/content/weapons/wip/kibas tuning prefabs/muzzlejets_templates/default_assets.bundle",
+                "assets/systems/effects/heathaze/defaultheathaze.bundle",
+                "assets/systems/effects/muzzleflash/muzzleflash.bundle",
+                "assets/content/audio/weapons/generic",
+                "assets/content/audio/blendoptions/assets.bundle",
+                "assets/content/weapons/additional_hands/client_assets.bundle",
+                "Mods/MG4/mg4_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MG4/mg4_200rd_mag.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/MG4/mg4_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MG4/mg4_100rd_mag.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/MG4/mg4_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MG4/mg4_front_sight.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/MG4/mg4_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MG4/mg4_long_barrel.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/MG4/mg4_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MG4/mg4_medium_barrel.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/MG4/mg4_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MG4/mg4_muzzle.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/MG4/mg4_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MG4/mg4_rear_sight.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/MG4/mg4_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MG4/mg4_short_barrel.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/MG4/mg4_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MG4/mg4_stock.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/MG4/mg4_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MG4/mg4_bipod.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps"
+            ]
+        },
+        {
+            "key": "Mods/MG4/mg4_textures.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps"
+            ]
+        },
+        {
+            "key": "Mods/M240L/weapon_m240l_container.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "assets/content/weapons/weapon_root_anim_fix.bundle",
+                "assets/content/weapons/wip/kibas tuning prefabs/muzzlejets_templates/default_assets.bundle",
+                "assets/systems/effects/heathaze/defaultheathaze.bundle",
+                "assets/systems/effects/muzzleflash/muzzleflash.bundle",
+                "assets/content/audio/weapons/generic",
+                "assets/content/audio/blendoptions/assets.bundle",
+                "assets/content/weapons/additional_hands/client_assets.bundle",
+                "Mods/M240L/m240l_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/M240L/m240l_100rd_mag.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/M240L/m240l_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/M240L/m240l_75rd_mag.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/M240L/m240l_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/M240L/m240l_bipod.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps"
+            ]
+        },
+        {
+            "key": "Mods/M240L/m240l_front_sight.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/M240L/m240l_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/M240L/m240l_rear_sight.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/M240L/m240l_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/M240L/m240l_grip_mount.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/M240L/m240l_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/M240L/m240l_handguard.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/M240L/m240l_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/M240L/m240l_short_barrel.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/M240L/m240l_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/M240L/m240l_short_heavy_barrel.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/M240L/m240l_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/M240L/m240l_long_barrel.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/M240L/m240l_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/M240L/m240l_long_heavy_barrel.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/M240L/m240l_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/M240L/m240l_stock.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/M240L/m240l_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/M240L/m240l_muzzlebrake.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/M240L/m240l_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/M240L/m240l_saimg_silencer.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/M240L/m240l_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/M240L/m240l_mxs_silencer.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/M240L/m240l_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/M240L/m240l_textures.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps"
+            ]
+        },
+        {
+            "key": "Mods/Minimi_MK3/weapon_minimi_mk3_container.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "assets/content/weapons/weapon_root_anim_fix.bundle",
+                "assets/content/weapons/wip/kibas tuning prefabs/muzzlejets_templates/default_assets.bundle",
+                "assets/systems/effects/heathaze/defaultheathaze.bundle",
+                "assets/systems/effects/muzzleflash/muzzleflash.bundle",
+                "assets/content/audio/weapons/generic",
+                "assets/content/audio/blendoptions/assets.bundle",
+                "assets/content/weapons/additional_hands/client_assets.bundle",
+                "Mods/Minimi_MK3/minimi_mk3_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/Minimi_MK3/minimi_100rd_mag.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/Minimi_MK3/minimi_mk3_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/Minimi_MK3/minimi_200rd_mag.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/Minimi_MK3/minimi_mk3_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/Minimi_MK3/minimi_front_sight.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/Minimi_MK3/minimi_mk3_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/Minimi_MK3/minimi_handguard.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/Minimi_MK3/minimi_mk3_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/Minimi_MK3/minimi_long_barrel.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/Minimi_MK3/minimi_mk3_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/Minimi_MK3/minimi_long_heavy_barrel.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/Minimi_MK3/minimi_mk3_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/Minimi_MK3/minimi_mk3_bipod.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps"
+            ]
+        },
+        {
+            "key": "Mods/Minimi_MK3/minimi_mk3_textures.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps"
+            ]
+        },
+        {
+            "key": "Mods/Minimi_MK3/minimi_muzzle.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/Minimi_MK3/minimi_mk3_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/Minimi_MK3/minimi_short_barrel.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/Minimi_MK3/minimi_mk3_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/Minimi_MK3/minimi_short_heavy_barrel.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/Minimi_MK3/minimi_mk3_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/Minimi_MK3/minimi_skeleton_stock.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/Minimi_MK3/minimi_mk3_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/Minimi_MK3/minimi_standard_stock.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/Minimi_MK3/minimi_mk3_textures.bundle"
+            ]
+        }
+    ]
+}

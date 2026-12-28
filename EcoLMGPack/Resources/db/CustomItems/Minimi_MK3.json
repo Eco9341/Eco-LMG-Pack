@@ -12,6 +12,7 @@
       "CanSellOnRagfair": true,
       "defAmmo": "54527a984bdc2d4e668b4567",
       "defMagType": "6ae5dee26df76a29329f8655",
+      "Height": 2,
       "Weight": 2.75,
       "bFirerate": 800,
       "SingleFireRate": 800,
@@ -406,7 +407,7 @@
     ]
   },
   "6ae5dee26df76a29329f8654": {
-    "itemTplToClone": "6513f0a194c72326990a3868",
+    "itemTplToClone": "660ea4453786cc0af808a1be",
     "parentId": "5448bc234bdc2d3c308b4569",
     "handbookParentId": "5b5f754a86f774094242f19b",
     "overrideProperties": {
@@ -418,7 +419,7 @@
       "ExaminedByDefault": true,
       "Weight": 1.37,
       "Width": 2,
-      "ExtraSideDown": 1,
+      "ExtraSizeDown": 0,
       "Ergonomics": -27,
       "LoadUnloadModifier": 75,
       "Cartridges": [
@@ -471,7 +472,7 @@
     "staticLootContainers": []
   },
   "6ae5dee26df76a29329f8655": {
-    "itemTplToClone": "6513f0a194c72326990a3868",
+    "itemTplToClone": "660ea4453786cc0af808a1be",
     "parentId": "5448bc234bdc2d3c308b4569",
     "handbookParentId": "5b5f754a86f774094242f19b",
     "overrideProperties": {
@@ -485,7 +486,7 @@
       "Ergonomics": -18,
       "Width": 2,
       "Height": 2,
-      "ExtraSideDown": 1,
+      "ExtraSizeDown": 0,
       "LoadUnloadModifier": 45,
       "Cartridges": [
         {

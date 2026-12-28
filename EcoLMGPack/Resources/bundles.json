@@ -103,6 +103,46 @@
             ]
         },
         {
+            "key": "Mods/KAC_LAMG/weapon_kac_lamg_556_container.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "assets/content/weapons/weapon_root_anim_fix.bundle",
+                "assets/content/weapons/wip/kibas tuning prefabs/muzzlejets_templates/default_assets.bundle",
+                "assets/systems/effects/heathaze/defaultheathaze.bundle",
+                "assets/systems/effects/muzzleflash/muzzleflash.bundle",
+                "assets/content/audio/weapons/generic",
+                "assets/content/audio/blendoptions/assets.bundle",
+                "assets/content/weapons/additional_hands/client_assets.bundle",
+                "Mods/KAC_LAMG/lamg_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/KAC_LAMG/kac_lamg_100rd_mag.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/KAC_LAMG/lamg_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/KAC_LAMG/kac_lamg_barrel.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "Mods/KAC_LAMG/lamg_textures.bundle",
+                "assets/content/items/mods/barrels/barrel_ar15_adar_406mm.bundle"
+            ]
+        },
+        {
+            "key": "Mods/KAC_LAMG/lamg_textures.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps"
+            ]
+        },
+        {
             "key": "Mods/M240L/weapon_m240l_container.bundle",
             "dependencyKeys": [
                 "shaders",

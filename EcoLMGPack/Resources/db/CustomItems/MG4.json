@@ -13,6 +13,7 @@
       "defAmmo": "54527a984bdc2d4e668b4567",
       "defMagType": "6af9f353ffb7535fc2a9a4de",
       "ammoCaliber": "Caliber556x45NATO",
+      "Height": 2,
       "Weight": 2.75,
       "bFirerate": 830,
       "SingleFireRate": 800,
@@ -494,7 +495,7 @@
       "Ergonomics": -27,
       "LoadUnloadModifier": 75,
       "Width": 2,
-      "ExtraSideDown": 1,
+      "ExtraSizeDown": 0,
       "Cartridges": [
         {
           "_name": "cartridges",
@@ -559,7 +560,7 @@
       "Ergonomics": -18,
       "Width": 2,
       "Height": 2,
-      "ExtraSideDown": 1,
+      "ExtraSizeDown": 0,
       "Cartridges": [
         {
           "_name": "cartridges",

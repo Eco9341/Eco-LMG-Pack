@@ -348,6 +348,84 @@
       "_tpl": "58d2912286f7744e27117493",
       "parentId": "6b3119f3f2e1300b30e942dd",
       "slotId": "mod_stock"
+    },
+    {
+      "_id": "6b37d78d4306fd63009eb5e9",
+      "_tpl": "6b36895591ef52d2ae79e5b3",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "StackObjectsCount": 1,
+        "UnlimitedCount": false,
+        "Repairable": {
+          "Durability": 100,
+          "MaxDurability": 100
+        },
+        "FireMode": {
+          "FireMode": "fullauto"
+        },
+        "BuyRestrictionMax": 1
+      }
+    },
+    {
+      "_id": "6b37d78b4306fd63009eb575",
+      "_tpl": "6b36895591ef52d2ae79e5b0",
+      "parentId": "6b37d78d4306fd63009eb5e9",
+      "slotId": "mod_magazine"
+    },
+    {
+      "_id": "6b37d78b4306fd63009eb576",
+      "_tpl": "6b368a5e91ef52d2ae79e5b8",
+      "parentId": "6b37d78d4306fd63009eb5e9",
+      "slotId": "mod_barrel"
+    },
+    {
+      "_id": "6b37d78b4306fd63009eb577",
+      "_tpl": "6b3793b089104e516cf6331a",
+      "parentId": "6b37d78d4306fd63009eb5e9",
+      "slotId": "mod_sight_rear_000",
+      "upd": {
+        "Sight": {
+          "ScopesCurrentCalibPointIndexes": [
+            0
+          ],
+          "ScopesSelectedModes": [
+            0
+          ],
+          "SelectedScope": 0,
+          "ScopeZoomValue": 0
+        }
+      }
+    },
+    {
+      "_id": "6b37d78b4306fd63009eb578",
+      "_tpl": "6b3793bc89104e516cf6331c",
+      "parentId": "6b37d78d4306fd63009eb5e9",
+      "slotId": "mod_stock"
+    },
+    {
+      "_id": "6b37d78b4306fd63009eb579",
+      "_tpl": "66012a1d3dff5074ed002e2a",
+      "parentId": "6b37d78b4306fd63009eb576",
+      "slotId": "mod_muzzle"
+    },
+    {
+      "_id": "6b37d78b4306fd63009eb57a",
+      "_tpl": "6b3793a389104e516cf63319",
+      "parentId": "6b37d78b4306fd63009eb576",
+      "slotId": "mod_sight_front",
+      "upd": {
+        "Sight": {
+          "ScopesCurrentCalibPointIndexes": [
+            0
+          ],
+          "ScopesSelectedModes": [
+            0
+          ],
+          "SelectedScope": 0,
+          "ScopeZoomValue": 0
+        }
+      }
     }
   ],
   "barter_scheme": {
@@ -382,13 +460,22 @@
           "_tpl": "5696686a4bdc2da3298b456a"
         }
       ]
+    ],
+    "6b37d78d4306fd63009eb5e9": [
+      [
+        {
+          "count": 2031,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
     ]
   },
   "loyal_level_items": {
     "6af0738296996125bc0816a7": 4,
     "6af0738296996125bc0816b1": 4,
     "6b00c4b5dd659929a85438e9": 4,
-    "6b3119f5f2e1300b30e94349": 3
+    "6b3119f5f2e1300b30e94349": 3,
+    "6b37d78d4306fd63009eb5e9": 4
   }
   }
 }
